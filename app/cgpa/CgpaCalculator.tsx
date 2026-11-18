@@ -153,7 +153,7 @@ export default function CgpaCalculator({ initial }: { initial: CgpaData | null }
 
         <p className="text-sm text-brand-100">New CGPA</p>
         <p className="mt-1 font-display text-5xl font-extrabold text-accent-500">{newCgpa === null ? "—" : newCgpa.toFixed(2)}</p>
-        {newCgpa === null && <p className="mt-1 text-sm text-brand-100">Add your previous CGPA and units to see this.</p>}
+        {newCgpa === null && <p className="mt-1 text-sm text-brand-100">Add your previous CGPA and units to see your total CGPA.</p>}
 
         <p className="mt-6 text-xs text-brand-100">Based on the 5-point scale. Results are an estimate; always confirm with your official result.</p>
       </aside>
