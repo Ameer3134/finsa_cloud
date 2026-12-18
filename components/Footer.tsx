@@ -22,7 +22,7 @@ export default async function Footer() {
 
   return (
     <footer className="mt-20 bg-brand-900 text-brand-100">
-      <Container className="grid gap-10 py-12 md:grid-cols-3">
+      <Container className="grid gap-10  pt-12 pb-8 md:grid-cols-3">
         <div className="flex items-start gap-4">
           <ImageSlot src={images.footerLogo} alt="Ascendant Administration logo" label="Logo" compact className="h-14 w-14 shrink-0 rounded-lg" />
           <p className="max-w-xs text-sm leading-relaxed">{site.inspiredBy}</p>
@@ -31,7 +31,7 @@ export default async function Footer() {
         {/* Quick links only show once logged in */}
         {user && (
           <div>
-            <h2 className="font-display text-base font-semibold text-white">Quick links</h2>
+            <h2 className="font-display text-base font-semibold text-accent-500">Quick links</h2>
             <ul className="mt-3 space-y-2 text-sm">
               {quickLinks.map((l) => (
                 <li key={l.href}>
@@ -45,12 +45,15 @@ export default async function Footer() {
         )}
 
         <div className={user ? "" : "md:col-span-2"}>
-          <h2 className="font-display text-base font-semibold text-white">Contact address</h2>
+          <h2 className="font-display text-base font-semibold text-accent-500">Contact address</h2>
           <p className="mt-3 text-sm leading-relaxed">{site.address}</p>
           <p className="mt-2 text-sm">
             Gmail: <a href={`mailto:${site.email}`} className="underline hover:text-accent-500">{site.email}</a>
           </p>
-         <ul className="mt-4 flex flex-wrap gap-2 sm:gap-3">
+        
+        </div>
+      </Container>
+       <ul className="mt-4 flex flex-wrap gap-2 sm:gap-3 items-center justify-center pb-2">
   {socials.map((s) => {
     const Icon = socialIcons[s.label];
     return (
@@ -69,8 +72,6 @@ export default async function Footer() {
     );
   })}
 </ul>
-        </div>
-      </Container>
       <div className="border-t border-accent-500 py-5 text-center text-xs">© {new Date().getFullYear()} FINSA, University of Ilorin. All rights reserved.</div>
     </footer>
   );
