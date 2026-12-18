@@ -151,19 +151,22 @@ export const handbookSections: HandbookSection[] = [
 
 
 
-  { title: "Registration & Course Registration", items: ["Explain when and how students register each session.", "List the documents or approvals needed."] },
+  { title: "Registration & Course Registration", items: [" All students (fresh and returning) must complete course registration within the official registration period stated on the University academic calendar.", " Registration is done on the University Student Portal after payment of school fees.", " Consult your Level Adviser before registering to confirm the correct courses for your level.", "  Late registration attracts a penalty and has a strict deadline. After the late registration window closes, a student is deemed to have voluntarily withdrawn for that session.", "Keep a printed copy of your course registration form. You will need it for examinations and clearance.", "  You can only register courses you are eligible for.", " Ensure your registration is fully completed and approved before lectures begin.", " For portal issues, visit the COMSIT help desk or contact your Level Adviser." ] },
 
 
-  { title: "Attendance & Examinations", items: ["State the minimum attendance required to sit exams.", "Explain exam rules and what happens with misconduct."] },
+  { title: "Attendance Requirements", items: [" Students must attend at least 75% of lectures to be eligible to sit for the examination in any course.", " A student who is absent from the University for more than six weeks in a semester without official permission is deemed to have voluntarily withdrawn."] },
+
+
+  { title: "Examination Rules (key points)", items: [" Only duly registered students are eligible to write examinations.", " Arrive at least 30 minutes before the start of each paper.", " Bring your Student ID Card and Course Registration Form.", " Sign the attendance register at the beginning of every paper.", " Use only your matriculation number (no names) on answer booklets", " You may not leave the examination hall until at least 75% of the allotted time has elapsed.", "Prohibited items include mobile phones, smartwatches, earbuds, flash drives, handbags, books, notes, and any unauthorised materials (whether switched on or off). These will be confiscated.", " Absence from an examination without a valid, documented reason (e.g., medical report from the University Health Services) results in a fail. Ignorance of the timetable is not accepted as an excuse."] },
 
 
 
 
-  { title: "Course Structure", items: ["List core and elective courses for each level.", "Note any prerequisites or carry-over rules."] },
+  { title: "Course Structure", items: ["B.Sc. Finance Programme; Duration: 4 years (UTME) or 3 years (Direct Entry)", "UTME: Five O’Level credits including English Language, Mathematics, and Economics, plus two other relevant subjects (Government, Financial Accounting, Commerce, etc.), in not more than two sittings.", "Direct Entry: A’Level passes in relevant subjects, or ND/HND (Upper Credit) in a related discipline, plus the O’Level requirements above.", "For the full list of courses by level, refer to the official Departmental Handbook."] },
 
 
-  { title: "Code of Conduct", items: ["Describe expected behaviour in class and on campus.", "Explain the disciplinary process."] },
+  { title: "Code of Conduct", items: ["Students of the Department of Finance are expected to uphold the University of Ilorin’s core values of Integrity, Networking, Justice, Excellence, Compassion and Teamwork (INJECT) and the motto Probitas Doctrina (Learning and Character).", "Maintain academic integrity at all times. Examination malpractice (including possession of unauthorised materials, collusion, impersonation, or writing on behalf of another student) attracts severe penalties, including rustication or expulsion.", " Dress modestly and in accordance with the University dress code.", "Respect lecturers, staff, and fellow students.", "  Avoid any form of misconduct that disrupts academic activities or brings the Department or University into disrepute.", "Use University facilities responsibly."] },
 
 
-  { title: "Important Contacts", items: ["Add office locations and official contact details."] },
+  { title: "Important Contacts", items: ["President FINSA, Jamiu Muheebulah Ayinde. Tel:07043301344. E-Mail:President.finsa@outlook.com.", "Public Relations Officer, FINSA. Owodunni Quadri, Tel: 07030704485, E-mail: profinsa956@gmail.com", "Welfare Director, FINSA. Onikeku Aliyah, Tel: 09169196853"] },
 ];
