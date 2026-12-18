@@ -4,6 +4,18 @@ import ImageSlot from "@/components/ui/ImageSlot";
 import { getSessionUser } from "@/lib/session";
 import { images } from "@/lib/images";
 import { quickLinks, site, socials } from "@/lib/site";
+import type { IconType } from "react-icons";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaTiktok, FaXTwitter } from "react-icons/fa6";
+
+// Which icon goes with which name in the socials list (lib/site.ts).
+const socialIcons: Record<string, IconType> = {
+  Facebook: FaFacebookF,
+  Instagram: FaInstagram,
+  LinkedIn: FaLinkedinIn,
+  TikTok: FaTiktok,
+  X: FaXTwitter,
+};
+
 
 export default async function Footer() {
   const user = await getSessionUser();
@@ -38,18 +50,28 @@ export default async function Footer() {
           <p className="mt-2 text-sm">
             Gmail: <a href={`mailto:${site.email}`} className="underline hover:text-accent-500">{site.email}</a>
           </p>
-          <ul className="mt-4 flex flex-wrap gap-2">
-            {socials.map((s) => (
-              <li key={s.label}>
-                <a href={s.href} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-brand-400 px-3 py-1.5 text-xs font-medium hover:border-accent-500 hover:text-accent-500">
-                  {s.label}
-                </a>                      
-              </li>
-            ))}
-          </ul>
+         <ul className="mt-4 flex flex-wrap gap-2 sm:gap-3">
+  {socials.map((s) => {
+    const Icon = socialIcons[s.label];
+    return (
+      <li key={s.label}>
+        <a
+          href={s.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={s.label}
+          title={s.label}
+          className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full border border-brand-400 transition-colors hover:border-accent-500 hover:text-accent-500"
+        >
+          {Icon ? <Icon size={18} aria-hidden="true" /> : s.label}
+        </a>
+      </li>
+    );
+  })}
+</ul>
         </div>
       </Container>
-      <div className="border-t border-brand-600 py-5 text-center text-xs">© {new Date().getFullYear()} FINSA, University of Ilorin. All rights reserved.</div>
+      <div className="border-t border-accent-500 py-5 text-center text-xs">© {new Date().getFullYear()} FINSA, University of Ilorin. All rights reserved.</div>
     </footer>
   );
 }

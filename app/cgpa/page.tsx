@@ -11,7 +11,7 @@ export default async function CgpaPage() {
   const saved = await getCgpa(user.uid); // this person's saved entries, if any
   return (
     <>
-      <PageHeader title="CGPA Calculator" subtitle="Work out your semester GPA and see how it changes your CGPA." />
+      <PageHeader title="CGPA" span="Calculator" subtitle="Work out your semester GPA and see how it changes your CGPA." />
       <CgpaCalculator initial={saved} />
     </>
   );
