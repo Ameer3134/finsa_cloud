@@ -30,7 +30,7 @@ export default function HandbookList({ sections, pdfUrl }: { sections: HandbookS
         </ButtonLink>
       </div>
 
-      {/* <div className="mt-8">
+      <div className="mt-8">
         <label htmlFor="handbook-search" className="sr-only">Search the handbook</label>
         <div className="relative">
           <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">🔍</span>
@@ -39,7 +39,7 @@ export default function HandbookList({ sections, pdfUrl }: { sections: HandbookS
         <p className="mt-2 text-sm text-slate-600" aria-live="polite">
           {results.length} of {sections.length} sections
         </p>
-      </div> */}
+      </div>
 
       {results.length === 0 ? (
         <Card className="mt-6 text-slate-600">No sections match “{query}”. Try a different word, or open the full PDF above.</Card>

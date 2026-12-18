@@ -25,5 +25,9 @@ next-env.d.ts
 npm-debug.log*
 
 .DS_Store
+<<<<<<< HEAD
 Thumbs.db
 .env*
+=======
+Thumbs.db
+>>>>>>> 9ae1c58b951e4eee9d165d9e6d1c63fde697eecb
