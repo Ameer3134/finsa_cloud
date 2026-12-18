@@ -99,7 +99,7 @@ export const peopleGroups: PeopleGroup[] = [
       { name: "Jamiu Olasunkanmi Adedokun", role: "Member", photo: "/people/editorial-jamiu.jpg", },
       { name: "Emmanuel Kanyinsola Suzan", role: "Member", photo: "/people/editorial-emmanuel.jpg",  },
       { name: "Owodunni Quadri Olamilekan", role: "Member" },
-      { name: "Abdul-Rasak Zainab Omolabake", role: "Member", photo:"people/ed-zainab" },
+      { name: "Abdul-Rasak Zainab Omolabake", role: "Member", photo:"/people/ed-zainab" },
       { name: "AbdulKareem Abdulgafar", role: "Member" },
       { name: "Abdulsalam Abdulazeem", role: "Member" },
       { name: "Imran Abimbola", role: "Member" },
@@ -119,8 +119,6 @@ export const peopleGroups: PeopleGroup[] = [
       { name: "Dr. Oyebola Fatima Etudaiye-Muhtar", role: "" },
       { name: "Dr. Abdulrazaq Taiye Jimoh", role: "" },
       { name: "Dr. kayode David Kolawole", role: "" },
-      { name: "Mr. Wasiu Oluwatoyin Ibrahim", role: "" },
-      { name: "Mr. Nurudeeen Adeshola Haliru", role: "" },
       { name: "Mr. Nurudeeen Adeshola Haliru", role: "" },
 
 

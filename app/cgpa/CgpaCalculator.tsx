@@ -23,6 +23,10 @@ type SaveState = "idle" | "saving" | "saved" | "error";
 const blankRow = (id: number): Row => ({ id, code: "", units: "", grade: "" });
 const startRows = () => [1, 2, 3, 4, 5].map(blankRow);
 
+// Row boxes: tighter padding on phones so four boxes fit on one line.
+const rowInput =
+  "min-w-0 w-full rounded-lg border border-brand-100 bg-white px-2 py-2.5 text-[10px] text-slate-800 placeholder:text-slate-400 focus:border-brand-400 focus:outline-2 focus:outline-brand-400 sm:px-3  placeholder:text-[10px] sm:placeholder:text-xs";
+
 // `initial` is what this person saved before (from any device), or null the first time.
 export default function CgpaCalculator({ initial }: { initial: CgpaData | null }) {
   const [rows, setRows] = useState<Row[]>(initial?.rows ?? startRows());
@@ -103,24 +107,24 @@ export default function CgpaCalculator({ initial }: { initial: CgpaData | null }
             {saveState === "saved" && "Saved to your account ✓"}
             {saveState === "error" && "Couldn’t save. Check your connection; it will try again when you change something."}
           </p>
-
-          <ul className="mt-3 space-y-3">
-            {rows.map((r, i) => (
-              <li key={r.id} className="grid grid-cols-[1fr_72px] gap-2 sm:grid-cols-[1fr_88px_140px_40px]">
-                <input aria-label={`Course ${i + 1} code`} placeholder="Course code (optional)" maxLength={20} value={r.code} onChange={(e) => update(r.id, { code: e.target.value })} className={`${inputClass} col-span-2 sm:col-span-1`} />
-                <input aria-label={`Course ${i + 1} units`} inputMode="numeric" placeholder="Units" maxLength={4} value={r.units} onChange={(e) => update(r.id, { units: e.target.value })} className={inputClass} />
-                <select aria-label={`Course ${i + 1} grade`} value={r.grade} onChange={(e) => update(r.id, { grade: e.target.value })} className={inputClass}>
-                  <option value="">Grade</option>
-                  {grades.map((g) => (
-                    <option key={g.letter} value={g.letter}>{g.letter} ({g.points.toFixed(1)})</option>
-                  ))}
-                </select>
-                <button type="button" aria-label={`Remove course ${i + 1}`} onClick={() => setRows((rs) => rs.filter((x) => x.id !== r.id))} className="cursor-pointer rounded-lg border border-brand-100 text-brand-500 hover:bg-brand-50">
-                  ✕
-                </button>
-              </li>
-            ))}
-          </ul>
+ 
+      <ul className="mt-3 space-y-3">
+  {rows.map((r, i) => (
+    <li key={r.id} className=" grid grid-cols-[79px_46px_68px_30px] gap-1.5 sm:grid-cols-[1fr_88px_140px_40px] sm:gap-2">
+      <input aria-label={`Course ${i + 1} code`} placeholder="Course Code" maxLength={20} value={r.code} onChange={(e) => update(r.id, { code: e.target.value })} className={rowInput} />
+      <input aria-label={`Course ${i + 1} units`} inputMode="numeric" placeholder="Units" maxLength={4} value={r.units} onChange={(e) => update(r.id, { units: e.target.value })} className={rowInput} />
+      <select aria-label={`Course ${i + 1} grade`} value={r.grade} onChange={(e) => update(r.id, { grade: e.target.value })} className={rowInput}>
+        <option value="">Grade</option>
+        {grades.map((g) => (
+          <option key={g.letter} value={g.letter}>{g.letter} ({g.points.toFixed(1)})</option>
+        ))}
+      </select>
+      <button type="button" aria-label={`Remove course ${i + 1}`} onClick={() => setRows((rs) => rs.filter((x) => x.id !== r.id))} className="cursor-pointer rounded-lg border border-red-200 text-sm font-semibold text-red-700 hover:bg-red-50">
+        ✕
+      </button>
+    </li>
+  ))}
+</ul>
 
           <div className="mt-5 flex flex-wrap gap-3">
             <Button type="button" variant="outline" disabled={rows.length >= 30} onClick={() => { setRows((rs) => [...rs, blankRow(nextId)]); setNextId((n) => n + 1); }}>
@@ -131,7 +135,7 @@ export default function CgpaCalculator({ initial }: { initial: CgpaData | null }
         </Card>
 
         <Card className="p-5 sm:p-7">
-          <h2 className="font-display text-xl font-semibold text-brand-900">Previous record (optional)</h2>
+          <h2 className="font-display text-xl font-semibold text-brand-900">Previous record </h2>
           <p className="mt-1 text-sm text-slate-600">Fill this in to get your new CGPA after this semester.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             <Field label="Previous CGPA" htmlFor="prev-cgpa">
@@ -153,7 +157,7 @@ export default function CgpaCalculator({ initial }: { initial: CgpaData | null }
 
         <p className="text-sm text-brand-100">New CGPA</p>
         <p className="mt-1 font-display text-5xl font-extrabold text-accent-500">{newCgpa === null ? "—" : newCgpa.toFixed(2)}</p>
-        {newCgpa === null && <p className="mt-1 text-sm text-brand-100">Add your previous CGPA and units to see this.</p>}
+        {newCgpa === null && <p className="mt-1 text-sm text-brand-100">Add your previous CGPA and units to see your new CGPA.</p>}
 
         <p className="mt-6 text-xs text-brand-100">Based on the 5-point scale. Results are an estimate; always confirm with your official result.</p>
       </aside>

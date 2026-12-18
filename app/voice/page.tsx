@@ -11,7 +11,7 @@ export default async function VoicePage() {
   const user = await requireUser("/voice");
   return (
     <>
-      <PageHeader title="Student Voice" subtitle="Have a suggestion, complaint or question? Send it straight to the executives." />
+      <PageHeader title="Student" span="Voice" subtitle="Have a suggestion, complaint or question? Send it straight to the executives." />
       <Container className="grid gap-8 py-10 lg:grid-cols-[1fr_320px]">
         <VoiceForm defaultName={user.name} defaultEmail={user.email} />
         <Card className="h-fit">

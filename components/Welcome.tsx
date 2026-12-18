@@ -26,7 +26,7 @@ export default function Welcome() {
           </div>
 
           <div className="animate-float">
-            <ImageSlot src={images.hero} alt="FINSA hero image" label="Hero image (1200×900)" priority className="aspect-[4/3] w-full rounded-2xl" />
+            <ImageSlot src={images.hero} alt="FINSA hero image" label="Hero image (1200×900)" priority className="aspect-4/3 w-full rounded-2xl" />
           </div>
         </Container>
       </section>
