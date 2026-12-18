@@ -32,7 +32,7 @@ export const peopleGroups: PeopleGroup[] = [
 
       { name: "Adedokun Jamiu Olasunkanmi", role: "Financial Secretary", photo: "/people/exec-finsec.jpg", },
 
-      { name: "Okunola Aminat Adunni", role: "Welfare Director", photo: "/people/exec-welfare.jpg", },
+      { name: "Onikeku Aliyah Oluwatomi", role: "Welfare Director", photo: "/people/image.png", },
 
       { name: "Owodunni Quadri Olamilekan", role: "Public Relations Officer", photo: "/people/exec-pro.jpg", },
 
@@ -53,13 +53,16 @@ export const peopleGroups: PeopleGroup[] = [
 
       { name: "Oyunkunle David", role: "Clerk", photo: "/people/src-clerk.jpg", },
 
+      { name: "Abdul-Azeem Abdul-Salam", role: "Chief Whip", photo: "/people/src-chiefwhip.jpg", },
+
+
       { name: "Quadri Ameerah", role: "Student Representative", photo: "/people/src-quadri.jpg", },
 
-      { name: "Ogunleye Abdul-Malik", role: "Student Representative", photo: "/people/src-student.jpg", },
+      { name: "Adeagbo Bolanle", role: "Student Representative", photo: "/people/src-adeagbo.jpg", },
 
       { name: "Imran Ademola", role: "Student Representative", photo: "/people/src-imran.jpg", },
 
-      { name: "Oguntimileyin Latifat Jadesola", role: "Student Representative", photo: "/people/src-0guntimeyin.jpg", },
+      { name: "Oguntimileyin Latifat Jadesola", role: "Student Representative", photo: "/people/src-oguntimeyin.jpg", },
 
       { name: "Balogun Ganiyah Adebisi", role: "Student Representative", photo: "/people/src-balogun.jpg", },
 
@@ -79,14 +82,14 @@ export const peopleGroups: PeopleGroup[] = [
     label: "Tutors",
     blurb: "Students who run tutorials and help with hard courses.",
     members: [
-      { name: "Abdulwahab O. Robiah", role: "Head of Academics, 300 Level", photo: "/people/tutor-robiah.jpg", },
+      { name: "Abdulwahab O. Robiah", role: "Head of Academics, 300 Level", },
       { name: "Fakunle Ayomide Paul", role: "Tutor, 200 Level", photo: "/people/tutor-fakunle.jpg", },
-      { name: "Emmanuel Adedokun", role: "Tutor, 300 Level", photo: "/people/tutor-adedokun.jpg", },
+      { name: "Emmanuel Adedokun", role: "Tutor, 300 Level", photo: "/people/tutor-emmanuel.jpg", },
 
-      { name: "Bello Kabirat O.", role: "Tutor, 300 Level", photo: "/people/tutor-bello.jpg", },
-      { name: "Alli Aishat", role: "Tutor, 300 Level", photo: "/people/tutor-alli.jpg", },
+      { name: "Bello Kabirat O.", role: "Tutor, 300 Level", photo: "/people/tutor-kabirat.jpg", },
+      { name: "Alli Aishat", role: "Tutor, 300 Level", photo: "/people/tutor-aishat.jpg", },
       { name: "Rofiat Abidemi", role: "Tutor", photo: "/people/tutor-rofiat.jpg", },
-      { name: "David Omobolaji Sami", role: "Tutor, 300 Level", photo: "/people/tutor-david.jpg", },
+      { name: "David Omobolaji Sami", role: "Tutor, 300 Level", photo: "/people/tutor-sami.jpg", },
       { name: "Popoola Abduljawad", role: "Tutor", photo: "/people/tutor-popoola.jpg", },
     ]
   },
@@ -96,13 +99,15 @@ export const peopleGroups: PeopleGroup[] = [
     blurb: "The team behind the association’s publications.",
     members: [
       { name: "Samad Kazeem", role: "Editor-in-Chief", photo: "/people/ed-samad.jpg", },
-      { name: "Jamiu Olasunkanmi Adedokun", role: "Member", photo: "/people/editorial-jamiu.jpg", },
-      { name: "Emmanuel Kanyinsola Suzan", role: "Member", photo: "/people/editorial-emmanuel.jpg",  },
-      { name: "Owodunni Quadri Olamilekan", role: "Member" },
-      { name: "Abdul-Rasak Zainab Omolabake", role: "Member", photo:"/people/ed-zainab" },
-      { name: "AbdulKareem Abdulgafar", role: "Member" },
-      { name: "Abdulsalam Abdulazeem", role: "Member" },
-      { name: "Imran Abimbola", role: "Member" },
+      { name: "Jamiu Olasunkanmi Adedokun", role: "Member", photo: "/people/exec-finsec.jpg", },
+      { name: "Emmanuel Kanyinsola Suzan", role: "Member", photo: "/people/ed-emmanuel.jpg",  },
+      { name: "Owodunni Quadri Olamilekan", role: "Member", photo: "/people/exec-pro.jpg", },
+      { name: "Abdul-Rasak Zainab Omolabake", role: "Member", photo:"/people/ed-zainab.jpg" },
+      { name: "AbdulKareem Abdulgafar", role: "Member", },
+
+      { name: "Abdul-Salam Abdul-Azeem", role: "Member", photo: "/people/src-chiefwhip.jpg" },
+
+      { name: "Imran Abimbola", role: "Member", photo: "/people/src-imran.jpg" },
 
     ],
   },
@@ -132,11 +137,33 @@ export const peopleGroups: PeopleGroup[] = [
 export const handbookPdfUrl = "https://drive.google.com/file/d/1RFd-HWKmV4YqN2muxpW-15tWNpbAUyDG/view?usp=drivesdk";
 
 export const handbookSections: HandbookSection[] = [
-  { title: "Welcome to the Department", items: ["Replace this with the department’s welcome message.", "Add a short history or mission statement here."] },
+  { title: "Welcome to the Department", items:["Welcome to the Department of Finance, a centre of excellence dedicated to developing competent, ethical, and innovative finance professionals.We are committed to delivering quality education and research that prepare students for the evolving demands of the financial world. Our programmes emphasise strong theoretical foundations, practical relevance, ethical conduct, and critical thinking, supported by experienced faculty. Through rigorous academic training, research, and professional development opportunities, we equip our students with the knowledge and skills needed to excel in academia, industry, and public service."] },
+
+  { title: "Brief History", items: ["The Department of Finance traces its roots to the Department of Accounting & Finance, which was established in 1981 under the leadership of the late Professor B.O. Ogundele. The first set of students was admitted in the 1981/82 session and graduated in 1984/85. In the 2012/2013 academic session, the department was split into the separate Departments of Accounting and Finance. Professor M.A. Ijaiya served as the pioneer Head of the Department of Finance. Today, the department offers undergraduate (B.Sc.), Master’s (M.Sc.), and Doctoral (Ph.D.) programmes in Finance, and its graduates continue to make significant contributions across the public and private sectors in Nigeria and beyond."] },
+
+
+  { title: "Vision", items: ["To build globally competitive financial experts equipped with high-level skills and problem-solving abilities in a dynamic financial system."]},
+
+
+  { title: "Mission", items: [ "To prepare our students for professional and academic careers in finance and related disciplines."] },
+
+
+
+
+
   { title: "Registration & Course Registration", items: ["Explain when and how students register each session.", "List the documents or approvals needed."] },
+
+
   { title: "Attendance & Examinations", items: ["State the minimum attendance required to sit exams.", "Explain exam rules and what happens with misconduct."] },
-  { title: "Grading System", items: ["Add the grading table: score ranges and grade points.", "Add the class of degree boundaries."] },
+
+
+
+
   { title: "Course Structure", items: ["List core and elective courses for each level.", "Note any prerequisites or carry-over rules."] },
+
+
   { title: "Code of Conduct", items: ["Describe expected behaviour in class and on campus.", "Explain the disciplinary process."] },
+
+
   { title: "Important Contacts", items: ["Add office locations and official contact details."] },
 ];
