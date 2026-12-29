@@ -26,7 +26,7 @@ export const peopleGroups: PeopleGroup[] = [
       
       { name: "Akinbuli Ruth Abisola", role: "Vice President", photo: "/people/exec-vp.jpg", },
 
-      { name: "Adepoju Abdul-Malik Moni", role: "General Secretary", },
+      { name: "Adepoju Abdul-Malik Moni", role: "General Secretary", photo: "/people/adepoju-malik.jpeg", },
 
        { name: "Adedoyin Daniel Oluwole", role: "Assistant General Secretary", photo: "/people/exec-asstgen.jpg", },
 
@@ -82,7 +82,7 @@ export const peopleGroups: PeopleGroup[] = [
     label: "Tutors",
     blurb: "Students who run tutorials and help with hard courses.",
     members: [
-      { name: "Abdulwahab O. Robiah", role: "Head of Academics, 300 Level", },
+      { name: "Abdulwahab O. Robiah", role: "Head of Academics, 300 Level", photo: "/people/robiah.jpeg", },
       { name: "Fakunle Ayomide Paul", role: "Tutor, 200 Level", photo: "/people/tutor-fakunle.jpg", },
       { name: "Emmanuel Adedokun", role: "Tutor, 300 Level", photo: "/people/tutor-emmanuel.jpg", },
 
@@ -103,7 +103,8 @@ export const peopleGroups: PeopleGroup[] = [
       { name: "Emmanuel Kanyinsola Suzan", role: "Member", photo: "/people/ed-emmanuel.jpg",  },
       { name: "Owodunni Quadri Olamilekan", role: "Member", photo: "/people/exec-pro.jpg", },
       { name: "Abdul-Rasak Zainab Omolabake", role: "Member", photo:"/people/ed-zainab.jpg" },
-      { name: "AbdulKareem Abdulgafar", role: "Member", },
+
+      { name: "AbdulKareem Abdulgafar", role: "Member", photo: "/people/gafar.jpeg" },
 
       { name: "Abdul-Salam Abdul-Azeem", role: "Member", photo: "/people/src-chiefwhip.jpg" },
 
