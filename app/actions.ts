@@ -1,7 +1,7 @@
 "use server";
 // Actions that only admins can run. Each one checks the login first.
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath , revalidateTag } from "next/cache";
 import { FieldValue } from "firebase-admin/firestore";
 import { adminDb } from "@/lib/firebase-admin";
 import { getSessionUser } from "@/lib/session";
@@ -35,6 +35,7 @@ export async function createAnnouncement(input: {
   } catch {
     return { error: "The announcement wasn’t saved. Please try again." };
   }
+  revalidateTag("announcements");
   revalidatePath("/", "layout");
   return {};
 }
@@ -48,6 +49,7 @@ export async function deleteAnnouncement(id: string): Promise<Result> {
   } catch {
     return { error: "Couldn’t delete that announcement. Try again." };
   }
+    revalidateTag("announcements");
   revalidatePath("/", "layout");
   return {};
 }

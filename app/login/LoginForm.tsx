@@ -8,6 +8,8 @@ import Field, { inputClass } from "@/components/ui/Field";
 import { friendlyAuthError } from "@/lib/authErrors";
 import { getFirebaseAuth, hasFirebaseClient } from "@/lib/firebase-client";
 import { startSession } from "@/lib/session-client";
+import PasswordInput from "@/components/ui/PasswordInput";
+
 
 export default function LoginForm({ next }: { next: string }) {
   const [email, setEmail] = useState("");
@@ -56,7 +58,9 @@ export default function LoginForm({ next }: { next: string }) {
         <input id="email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} className={inputClass} />
       </Field>
       <Field label="Password" htmlFor="password">
-        <input id="password" type="password" required autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} className={inputClass} />
+
+        <PasswordInput id="password" required autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} />
+
         <button type="button" onClick={onForgot} className="mt-2 cursor-pointer text-sm font-medium text-brand-500 underline">
           Forgot password?
         </button>

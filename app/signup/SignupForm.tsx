@@ -8,6 +8,7 @@ import Field, { inputClass } from "@/components/ui/Field";
 import { friendlyAuthError } from "@/lib/authErrors";
 import { getFirebaseAuth, hasFirebaseClient } from "@/lib/firebase-client";
 import { startSession } from "@/lib/session-client";
+import PasswordInput from "@/components/ui/PasswordInput";
 
 export default function SignupForm() {
   const [firstName, setFirstName] = useState("");
@@ -58,13 +59,14 @@ export default function SignupForm() {
   </Field>
 </div>
       <Field label="Email" htmlFor="email">
+
         <input id="email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} className={inputClass} />
       </Field>
       <Field label="Password" htmlFor="password" hint="At least 8 characters.">
-        <input id="password" type="password" required minLength={8} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} className={inputClass} />
+        <PasswordInput id="password" required minLength={8} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} />
       </Field>
-      <Field label="Confirm password" htmlFor="confirm">
-        <input id="confirm" type="password" required minLength={8} autoComplete="new-password" value={confirm} onChange={(e) => setConfirm(e.target.value)} className={inputClass} />
+      <Field label="Confirm password" htmlFor="confirm" hint="Enter the same password again.">
+        <PasswordInput id="confirm" required minLength={8} autoComplete="new-password" value={confirm} onChange={(e) => setConfirm(e.target.value)} />
       </Field>
       <Button type="submit" disabled={pending} className="w-full">
         {pending ? "Creating account…" : "Sign up"}
