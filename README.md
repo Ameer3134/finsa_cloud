@@ -192,3 +192,5 @@ Set these in `.env.local` locally and in the Vercel project settings when deploy
 | `NEXT_PUBLIC_FIREBASE_API_KEY`, `..._AUTH_DOMAIN`, `..._PROJECT_ID`, `..._APP_ID` | Yes | Firebase keys for the login form (these are not secret) |
 | `FIREBASE_PROJECT_ID`, `FIREBASE_CLIENT_EMAIL`, `FIREBASE_PRIVATE_KEY` | Yes | Server key for sessions and the database (**secret**) |
 | `NEXT_PUBLIC_CLOUDINARY_CL
+
+____________
